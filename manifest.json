@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Pinnacle Fair Odds",
+  "version": "1.0",
+  "description": "Remove juice das odds da Pinnacle e mostra a fair odd automaticamente",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://pinnacle.com/*",
+        "*://*.pinnacle.com/*",
+        "*://pinnacle.ca/*",
+        "*://*.pinnacle.ca/*",
+        "*://pinnacle.bet/*",
+        "*://*.pinnacle.bet/*",
+        "*://pinnacle.bet.br/*",
+        "*://*.pinnacle.bet.br/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}

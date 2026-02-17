@@ -1,0 +1,45 @@
+/* Fair odds badge injected next to Pinnacle odds */
+.fair-odds-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #00c853, #00e676);
+  color: #000;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  margin-left: 4px;
+  vertical-align: middle;
+  line-height: 1.4;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  box-shadow: 0 1px 3px rgba(0, 200, 83, 0.3);
+  cursor: default;
+  position: relative;
+}
+.fair-odds-badge:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  z-index: 9999;
+  margin-bottom: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+/* EV indicator */
+.fair-odds-badge.ev-positive {
+  background: linear-gradient(135deg, #00c853, #00e676);
+}
+.fair-odds-badge.ev-neutral {
+  background: linear-gradient(135deg, #ffd600, #ffea00);
+}
+.fair-odds-badge.ev-negative {
+  background: linear-gradient(135deg, #78909c, #90a4ae);
+  color: #fff;
+}
